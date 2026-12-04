@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms magical_garbage_reentrancy_blocked
+#print axioms magical_garbage_underpaid_rejected
+#print axioms magical_garbage_zero_owner_rejected
+#print axioms magical_garbage_mint_preserves_cap
+#print axioms magical_garbage_mint_conserves_supply_diff
+end LeanVerify
